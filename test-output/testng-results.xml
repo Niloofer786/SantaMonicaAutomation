@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T22:20:14 IST" name="Suite" finished-at="2025-12-04T22:21:54 IST" duration-ms="100150">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T22:20:14 IST" name="Test" finished-at="2025-12-04T22:21:54 IST" duration-ms="100150">
+      <class name="test_santa_pkg.Login_test_Santa">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test_santa_pkg.Login_test_Santa@478190fc]" started-at="2025-12-04T22:20:05 IST" name="setup" finished-at="2025-12-04T22:20:14 IST" duration-ms="9616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="datadrivern()[pri:0, instance:test_santa_pkg.Login_test_Santa@478190fc]" started-at="2025-12-04T22:20:14 IST" name="datadrivern" finished-at="2025-12-04T22:21:09 IST" duration-ms="54727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- datadrivern -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test_santa_pkg.Login_test_Santa@478190fc]" started-at="2025-12-04T22:21:55 IST" name="tearDown" finished-at="2025-12-04T22:21:55 IST" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test_santa_pkg.Login_test_Santa -->
+      <class name="test_santa_pkg.Flight_Test">
+        <test-method is-config="true" signature="initPage()[pri:0, instance:test_santa_pkg.Flight_Test@564fabc8]" started-at="2025-12-04T22:21:09 IST" name="initPage" finished-at="2025-12-04T22:21:09 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPage -->
+        <test-method signature="bookFlight()[pri:1, instance:test_santa_pkg.Flight_Test@564fabc8]" started-at="2025-12-04T22:21:09 IST" name="bookFlight" finished-at="2025-12-04T22:21:28 IST" depends-on-methods="datadrivern" duration-ms="19150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookFlight -->
+        <test-method signature="opennewwindow()[pri:2, instance:test_santa_pkg.Flight_Test@564fabc8]" started-at="2025-12-04T22:21:28 IST" name="opennewwindow" finished-at="2025-12-04T22:21:36 IST" depends-on-methods="test_santa_pkg.Flight_Test.bookFlight" duration-ms="7433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- opennewwindow -->
+      </class> <!-- test_santa_pkg.Flight_Test -->
+      <class name="test_santa_pkg.Test_Careers_Santa">
+        <test-method is-config="true" signature="init()[pri:0, instance:test_santa_pkg.Test_Careers_Santa@16d04d3d]" started-at="2025-12-04T22:21:36 IST" name="init" finished-at="2025-12-04T22:21:36 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- init -->
+        <test-method signature="fileup()[pri:0, instance:test_santa_pkg.Test_Careers_Santa@16d04d3d]" started-at="2025-12-04T22:21:36 IST" name="fileup" finished-at="2025-12-04T22:21:54 IST" depends-on-methods="bookFlight" duration-ms="18720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fileup -->
+      </class> <!-- test_santa_pkg.Test_Careers_Santa -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
